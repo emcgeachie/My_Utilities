@@ -1,0 +1,25 @@
+{
+  "folders": [
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Utilities",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto"
+  ],
+  "files": [
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\Wincup\\wincup_app.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto\\build_data_new_xch.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\PA Dashboard\\Start SpendBI.bat",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\Utility-Join-Data\\join_data_app.py"
+  ],
+  "hidden": [
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto\\append.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto\\build_py_avtel.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto\\extend_tables.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto\\extract_refs.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto\\refresh.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\avtel-auto\\remove_sheets.py",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Utilities\\procurement_manager_v2.py"
+  ],
+  "descriptions": {
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Automation\\Wincup\\wincup_app.py": "Update full file as is then add the new data",
+    "C:\\Users\\EdwardMcGeachie\\Projects\\Utilities\\Category Reports.html": "Standard Transaction Category Data Report"
+  }
+}
